@@ -74,3 +74,11 @@ body:
       description: Anything else about how the game ran on this machine. Screenshots welcome.
     validations:
       required: false
+  - type: input
+    id: steam_key_contact
+    attributes:
+      label: Free Steam Key Contact (Optional)
+      description: Beta testers who submit helpful bug or hardware reports will receive a free Steam key when Humanity Ascends launches on Steam! Drop your X handle (e.g. @yourhandle) or email here — note that GitHub issues are public.
+      placeholder: e.g. @yourhandle or you@example.com
+    validations:
+      required: false

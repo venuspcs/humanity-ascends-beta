@@ -2,19 +2,25 @@
 
 **Humanity Ascends** is a closed-source indie strategy, city-building, and 3D combat game, built solo by a disabled Navy veteran.
 
-🌐 Learn more: [veteranprepper.org](https://veteranprepper.org)
+🌐 Learn more & download the Public Beta: [veteranprepper.org](https://veteranprepper.org)
 
 ---
 
 ## What this repository is for
 
-This repository is **strictly for Public Beta feedback**. It contains **no game source code** — the source is kept private.
+This repository is **strictly for Public Beta feedback and compiled beta releases**. It contains **no game source code** — the source is kept private.
 
 Use it to file:
 
 - 🐞 **Bug reports** — crashes, glitches, wrong models or maps, anything that misbehaves
 - 🖥️ **Hardware / GPU compatibility reports** — how the game runs on your machine
 - 💡 **Gameplay feedback** — what works, what feels off, and ideas for improvement
+
+## 🎁 Free Steam Key for Beta Testers
+
+Beta testers who submit helpful **bug reports** or **hardware/performance reports** will receive a **free Steam key** when Humanity Ascends launches on Steam!
+
+Both the Bug Report and Hardware Report forms include an optional **Free Steam Key Contact** field where you can leave your X handle (e.g. `@yourhandle`) or email (please note that GitHub issues are public).
 
 ## File a report
 
@@ -26,7 +32,7 @@ Pick the form that fits:
 
 Or start from the [issue chooser](https://github.com/venuspcs/humanity-ascends-beta/issues/new/choose).
 
-**Tip:** If your build has an in-game **Report Bug** button, use it — it copies your build version, operating system, GPU, and recent log lines to your clipboard so you can paste them straight into the Bug Report form. Please remove any personal information before posting.
+**Tip:** Use the in-game **REPORT BUG** button on the Main Menu or top HUD bar — it copies your build version, operating system, CPU, GPU/renderer, and current game context to your clipboard and opens the issue chooser in your browser (with zero background network calls or telemetry). Please remove any personal information before posting.
 
 ## What happens next
 
