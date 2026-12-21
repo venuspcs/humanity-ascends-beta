@@ -1,0 +1,50 @@
+name: Gameplay & Feature Feedback
+description: Share what worked, what felt off, and ideas for Humanity Ascends.
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Build Version
+      placeholder: v0.2.5
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of Game
+      options:
+        - Main Menu / Setup (regions, start year)
+        - 2D Strategic Map
+        - City Builder
+        - 3D Terrain Transit / Exploration
+        - 3D Land Combat
+        - 3D Air Combat
+        - 3D Naval Combat
+        - Space Combat
+        - Units, Eras & Visuals
+        - UI / Controls / Accessibility
+        - Audio
+        - Performance
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: worked_well
+    attributes:
+      label: What Worked Well
+    validations:
+      required: false
+  - type: textarea
+    id: needs_improvement
+    attributes:
+      label: What Felt Off or Needs Improvement
+    validations:
+      required: true
+  - type: textarea
+    id: suggestions
+    attributes:
+      label: Suggestions
+    validations:
+      required: false

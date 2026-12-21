@@ -1,0 +1,80 @@
+name: Bug Report
+description: Report a crash, glitch, or anything that doesn't behave as expected in the Humanity Ascends Public Beta.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing the Humanity Ascends Public Beta! Please fill in as much as you can.
+        If you used the in-game **Report Bug** button, paste what it copied into the diagnostic field at the bottom.
+  - type: input
+    id: version
+    attributes:
+      label: Build Version
+      description: Shown in the game's About screen or main menu.
+      placeholder: v0.2.5
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating System & Distro/Version
+      placeholder: e.g. Windows 11 24H2, Ubuntu 24.04, Debian 13 (ARM64)
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU & Driver
+      placeholder: e.g. NVIDIA RTX 3060, driver 550.120 / AMD Radeon RX 6600, Mesa 24.2 / Intel UHD 620
+    validations:
+      required: true
+  - type: input
+    id: scenario
+    attributes:
+      label: Scenario / Theater / Era
+      description: Starting region, theater/map, and year or era when the bug happened.
+      placeholder: e.g. Americas, 2000 AD / Mars colony / Moon
+    validations:
+      required: false
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - 2D Strategic Map
+        - City Builder
+        - 3D Transit
+        - 3D Combat (Land)
+        - 3D Combat (Air)
+        - 3D Combat (Naval)
+        - Space Combat
+        - Main Menu / Other
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What Happened
+      description: Describe the bug. What did you expect to happen instead? Screenshots or short videos help a lot (drag and drop them here).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Start a new game in ...
+        2. Open ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional Log/Diagnostic Paste
+      description: Paste the diagnostic text from the in-game Report Bug button, or any log output. Please remove personal information first.
+      render: text
+    validations:
+      required: false
