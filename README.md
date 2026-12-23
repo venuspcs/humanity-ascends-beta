@@ -4,6 +4,8 @@
 
 🌐 Learn more & download the Public Beta: [veteranprepper.org](https://veteranprepper.org)
 
+> **Free for Beta Testers only.** The full game won't be free when it launches on Steam. Beta testers who send helpful reports get a free Steam key.
+
 ---
 
 ## What this repository is for
