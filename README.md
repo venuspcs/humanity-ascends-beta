@@ -1,5 +1,7 @@
 # Humanity Ascends — Public Beta Feedback
 
+> **[💖 Help me keep this free - Sponsor Now →](https://github.com/sponsors/venuspcs)**
+
 **Humanity Ascends** is a closed-source indie strategy, city-building, and 3D combat game, built solo by a disabled Navy veteran.
 
 🌐 Learn more & download the Public Beta: [veteranprepper.org](https://veteranprepper.org)
